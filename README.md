@@ -30,9 +30,9 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
-
+- Solution URL: (https://github.com/josh-akins/Product-preview-card)
+- Live Site URL: (https://product-preview-card-one-ruddy.vercel.app/)
+  
 ## My process
 
 ### Built with
@@ -63,5 +63,5 @@ Describe how you used AI tools (if any) during this project. This helps demonstr
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
+- Website - [Josh Akins](https://product-preview-card-one-ruddy.vercel.app/)
 - Frontend Mentor - [@josh-akins](https://wwww.frontendmentor.io/profile/josh-akins)
