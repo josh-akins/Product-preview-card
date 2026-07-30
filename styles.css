@@ -1,0 +1,232 @@
+/* Custom Fonts */
+.frauncesLight {
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-weight: 250;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+}
+
+.montserratLight {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: hsl(30, 38%, 92%);
+}
+
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 40rem;
+  margin: 40px 10px;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: hsl(0, 0%, 100%);
+}
+
+.productImage {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.productImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 15px;
+  padding: 20px 35px;
+  overflow: hidden;
+}
+
+.cardContent h1,
+.cardContent h2,
+.cardContent p {
+  margin: 0;
+}
+
+.cardTag {
+  font-family: "Montserrat", serif;
+  font-weight: 400;
+  font-size: large;
+  letter-spacing: 0.2em;
+  font-style: normal;
+  color: hsl(228, 12%, 48%);
+}
+
+.cardTitle {
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-size: 2rem;
+  color: hsl(212, 21%, 14%);
+  font-weight: 700;
+  font-style: normal;
+}
+
+.cardDescription {
+  font-family: "Montserrat", serif;
+  font-weight: 500;
+  line-height: 1.3rem;
+  font-style: normal;
+  color: hsl(228, 12%, 48%);
+}
+
+.cardPricing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.cardPricing p {
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-size: 2rem;
+  font-weight: 700;
+  font-style: normal;
+  color: hsl(158, 36%, 37%);
+}
+
+.cardPricing span {
+  font-family: "Montserrat", serif;
+  font-weight: 550;
+  font-size: 1rem;
+  font-style: normal;
+  color: hsl(228, 12%, 48%);
+  text-decoration: line-through;
+}
+
+.cardButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  gap: 15px;
+  padding: 15px 0px;
+  border: none;
+  border-radius: 8px;
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(158, 36%, 37%);
+  transition: transform ease-in-out 0.3s;
+}
+
+
+
+.cardButton img,
+.cardButton h3 {
+  margin: 0;
+}
+
+.cardButton h3 {
+  font-family: "Montserrat", serif;
+  font-weight: 500;
+  font-size: 1rem;
+  font-style: normal;
+  color: hsl(0, 0%, 100%);
+}
+
+.cardButton:hover{
+  background-color: hsl(158, 42%, 18%);
+}
+
+footer {
+  margin-top: auto;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: hsl(30, 18%, 87%);
+  text-align: center;
+  padding: 20px 0;
+}
+
+.attribution {
+  font-family: "Montserrat", serif;
+  font-weight: 500;
+  font-size: 1rem;
+  font-style: normal;
+  color: hsl(228, 12%, 48%);
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+@media (min-width: 48em) {
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: hsl(30, 38%, 92%);
+    overflow: hidden;
+  }
+
+  .cardContainer {
+    display: flex;
+    flex-direction: row;
+    border-radius: 12px;
+    min-height: auto;
+    max-width: 40em;
+    margin: 80px 10px;
+    overflow: hidden;
+  }
+
+  .cardContent {
+    width: 85%;
+  }
+
+  .cardContent h2{
+    font-size: small;
+    letter-spacing: 1em;
+  }
+
+  .cardDescription p {
+    line-height: 1.3em;
+  }
+
+  .cardContent h1 {
+    font-size: 2.2rem;
+    line-height: 2rem;
+  }
+
+  footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: hsl(30, 18%, 87%);
+    text-align: center;
+    padding: 20px 0;
+  }
+}
